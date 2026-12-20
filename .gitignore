@@ -1,0 +1,67 @@
+# ============================================================
+# EchoPilot .gitignore
+# 忽略编译产物、运行时数据、发布包与 IDE 文件
+# ============================================================
+
+# ---------- .NET 编译产物 ----------
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+[Bb]uild/
+[Oo]ut/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.deps.json
+*.runtimeconfig.json
+
+# ---------- 发布目录（build_and_release.ps1 输出）----------
+release/
+publish/
+*.zip
+
+# ---------- 用户运行时数据（含敏感信息与大文件）----------
+# 配置文件含 API Key、Base URL、热键等个人设置，不应入库
+config/
+# 模型缓存（ggml-*.bin，可达数 GB）与通用缓存
+cache/
+# 运行日志
+logs/
+*.log
+
+# ---------- 用户特定 / 机器特定文件 ----------
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# ---------- Visual Studio / Rider / VS Code ----------
+.vs/
+.vscode/
+.idea/
+*.sln.iml
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# ---------- NuGet ----------
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# ---------- OS 生成文件 ----------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+*.temp
+*.swp
+
+# ---------- 测试覆盖率 ----------
+*.coverage
+*.coveragexml
+TestResults/

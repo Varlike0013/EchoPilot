@@ -1,0 +1,77 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:theme="clr-namespace:WPF_MES.Shared.Themes">
+
+    <!--
+      颜色唯一来源为 WPF_MES.Shared.Themes.ThemePalette.Current。
+      ThemeColors.UseDark 改变时会通知这些 Binding 自动切换到暗色或亮色。
+    -->
+
+    <!-- 主色 / 危险色 -->
+    <SolidColorBrush x:Key="PrimaryBrush"        Color="{Binding PrimaryColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="PrimaryHoverBrush"   Color="{Binding PrimaryHoverColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="PrimaryGradientMidBrush" Color="{Binding PrimaryGradientMidColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="DangerBrush"         Color="{Binding DangerColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="DangerHoverBrush"    Color="{Binding DangerHoverColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="DangerBgBrush"       Color="{Binding DangerBgColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="DangerFgBrush"       Color="{Binding DangerFgColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="WarningBgBrush"      Color="{Binding WarningBgColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="WarningFgBrush"      Color="{Binding WarningFgColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="SuccessBgBrush"      Color="{Binding SuccessBgColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="SuccessFgBrush"      Color="{Binding SuccessFgColor, Source={x:Static theme:ThemePalette.Current}}" />
+
+    <!-- 语义背景 -->
+    <SolidColorBrush x:Key="InfoHeaderBrush"     Color="{Binding InfoHeaderColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="TableHeaderBrush"    Color="{Binding TableHeaderColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="SuccessHeaderBrush"  Color="{Binding SuccessHeaderColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="SuccessTextBrush"    Color="{Binding SuccessTextColor, Source={x:Static theme:ThemePalette.Current}}" />
+
+    <!-- 中性 -->
+    <SolidColorBrush x:Key="PageBackgroundBrush"    Color="{Binding PageBackgroundColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="CardBackgroundBrush"    Color="{Binding CardBackgroundColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="CardBorderBrush"        Color="{Binding CardBorderColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <Thickness x:Key="CardBorderThickness">2</Thickness>
+    <CornerRadius x:Key="CardCornerRadius">8</CornerRadius>
+    <SolidColorBrush x:Key="GridLineBrush"          Color="{Binding GridLineColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="SecondaryBgBrush"       Color="{Binding SecondaryBgColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="SecondaryHoverBrush"    Color="{Binding SecondaryHoverColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="PreviewSurfaceBrush"      Color="{Binding PreviewSurfaceColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="SecondaryBorderBrush"   Color="{Binding SecondaryBorderColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="DisabledBgBrush"        Color="{Binding DisabledBgColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="DisabledFgBrush"        Color="{Binding DisabledFgColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="TextPrimaryBrush"       Color="{Binding TextPrimaryColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="TextSecondaryBrush"     Color="{Binding TextSecondaryColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="LabelTextBrush"         Color="{Binding LabelTextColor, Source={x:Static theme:ThemePalette.Current}}" />
+
+    <!-- 表格 -->
+    <SolidColorBrush x:Key="RowOddBrush"       Color="{Binding RowOddColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="RowEvenBrush"      Color="{Binding RowEvenColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="RowHoverBrush"     Color="{Binding RowHoverColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="RowSelectedBrush"  Color="{Binding RowSelectedColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="ValueRedBrush"     Color="{Binding ValueRedColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="RowNgBrush"        Color="{Binding RowNgColor, Source={x:Static theme:ThemePalette.Current}}" />
+
+    <!-- 深色面板 -->
+    <SolidColorBrush x:Key="DarkPanelBrush"       Color="{Binding DarkPanelColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="DarkPanelDeepBrush"   Color="{Binding DarkPanelDeepColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="FavoriteStarBrush"    Color="{Binding FavoriteStarColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="OnPrimaryBrush"       Color="{Binding OnPrimaryColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="ShadowBrush"          Color="{Binding ShadowColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="OverlayBrush"         Color="{Binding OverlayColor, Source={x:Static theme:ThemePalette.Current}}" />
+
+    <!-- 侧栏：动态主题，不再固定为暗色 -->
+    <SolidColorBrush x:Key="SidebarGroupBrush"       Color="{Binding SidebarGroupColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="SidebarGroupHoverBrush"  Color="{Binding SidebarGroupHoverColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="SidebarItemBrush"        Color="{Binding SidebarItemColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="SidebarItemHoverBrush"   Color="{Binding SidebarItemHoverColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="SidebarTextBrush"        Color="{Binding SidebarTextColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="SidebarTextSubBrush"     Color="{Binding SidebarTextSubColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="SidebarTextHintBrush"    Color="{Binding SidebarTextHintColor, Source={x:Static theme:ThemePalette.Current}}" />
+
+    <!-- 滚动条：动态主题 -->
+    <SolidColorBrush x:Key="ScrollTrackBrush"      Color="{Binding ScrollTrackColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="ScrollThumbBrush"      Color="{Binding ScrollThumbColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="ScrollThumbHoverBrush" Color="{Binding ScrollThumbHoverColor, Source={x:Static theme:ThemePalette.Current}}" />
+    <SolidColorBrush x:Key="ScrollThumbDragBrush"  Color="{Binding ScrollThumbDragColor, Source={x:Static theme:ThemePalette.Current}}" />
+
+</ResourceDictionary>
